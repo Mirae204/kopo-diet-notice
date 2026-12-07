@@ -1,0 +1,11 @@
+{
+  "latest_version": "1.0.0",
+  "download_url": "https://github.com/Mirae204/kopo-diet-notice/releases",
+  "update_message": "새로운 버전이 출시되었습니다.",
+  "notice": {
+    "id": "2026-12-07-01",
+    "title": "알림",
+    "content": "프로그램 업데이트 연동",
+    "active": true
+  }
+}
