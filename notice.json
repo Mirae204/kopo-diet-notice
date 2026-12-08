@@ -1,11 +1,11 @@
 {
-  "latest_version": "0.3.3",
-  "download_url": "https://github.com/Mirae204/kopo-diet-notice/releases",
-  "update_message": "새로운 버전이 출시되었습니다.",
+  "latest_version": "0.4.1",
+  "update_message": "전국 33개 폴리텍 캠퍼스 지원, 다크 모드 및 포인트 컬러 커스텀, 식단 복사, 메뉴 클릭 시 구글 검색 기능이 추가되었습니다.",
+  "download_url": "https://github.com/Mirae204/kopo-diet-notice/releases/latest",
   "notice": {
-    "id": "2026-12-07-01",
-    "title": "알림",
-    "content": "프로그램 업데이트 연동",
-    "active": false
+    "active": false,
+    "id": "20261208_v041",
+    "title": "새 소식",
+    "content": ""
   }
 }
