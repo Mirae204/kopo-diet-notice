@@ -1,0 +1,51 @@
+{
+  "Ⅰ대학": {
+    "서울정수": "https://www.kopo.ac.kr/jungsu/content.do?menu=247",
+    "서울강서": "https://www.kopo.ac.kr/kangseo/content.do?menu=262",
+    "성남": "https://www.kopo.ac.kr/seongnam/content.do?menu=4304",
+    "제주": "https://www.kopo.ac.kr/jeju/content.do?menu=5145"
+  },
+  "Ⅱ대학": {
+    "남인천": "https://www.kopo.ac.kr/namincheon/content.do?menu=6982",
+    "화성": "https://www.kopo.ac.kr/hwaseong/content.do?menu=7071"
+  },
+  "Ⅲ대학": {
+    "춘천": "https://www.kopo.ac.kr/chuncheon/content.do?menu=4819",
+    "원주": "https://www.kopo.ac.kr/wonju/content.do?menu=3055",
+    "강릉": "https://www.kopo.ac.kr/gangneung/content.do?menu=2705"
+  },
+  "Ⅳ대학": {
+    "대전": "https://www.kopo.ac.kr/daejeon/content.do?menu=5417",
+    "청주": "https://www.kopo.ac.kr/cheongju/content.do?menu=6120",
+    "아산": "https://www.kopo.ac.kr/asan/content.do?menu=6604",
+    "충남": "https://www.kopo.ac.kr/chungnam/content.do?menu=2922",
+    "충주": "https://www.kopo.ac.kr/chungju/content.do?menu=2830"
+  },
+  "Ⅴ대학": {
+    "광주": "https://www.kopo.ac.kr/gwangju/content.do?menu=4636",
+    "전북": "https://www.kopo.ac.kr/jb/content.do?menu=4464",
+    "전남": "https://www.kopo.ac.kr/jeonnam/content.do?menu=3958",
+    "익산": "https://www.kopo.ac.kr/iksan/content.do?menu=3163",
+    "순천": "https://www.kopo.ac.kr/suncheon/content.do?menu=3583"
+  },
+  "Ⅵ대학": {
+    "대구": "https://www.kopo.ac.kr/daegu/content.do?menu=4175",
+    "구미": "https://www.kopo.ac.kr/gumi/content.do?menu=4941",
+    "남대구": "https://www.kopo.ac.kr/namdaegu/content.do?menu=5752",
+    "포항": "https://www.kopo.ac.kr/pohang/content.do?menu=6012",
+    "영주": "https://www.kopo.ac.kr/yeongju/content.do?menu=6229"
+  },
+  "Ⅶ대학": {
+    "창원": "https://www.kopo.ac.kr/changwon/content.do?menu=3396",
+    "부산": "https://www.kopo.ac.kr/busan/content.do?menu=5609",
+    "울산": "https://www.kopo.ac.kr/ulsan/content.do?menu=3707",
+    "동부산": "https://www.kopo.ac.kr/dongbusan/content.do?menu=6502",
+    "진주": "https://www.kopo.ac.kr/jinju/content.do?menu=6767"
+  },
+  "특성화대학": {
+    "반도체융합": "https://www.kopo.ac.kr/semi/content.do?menu=3295",
+    "바이오": "https://www.kopo.ac.kr/bio/content.do?menu=5892",
+    "항공": "https://www.kopo.ac.kr/kapc/content.do?menu=3821",
+    "로봇": "https://www.kopo.ac.kr/robot/content.do?menu=9104"
+  }
+}
