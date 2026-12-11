@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.4.1",
-  "update_message": "전국 33개 폴리텍 캠퍼스 지원, 다크 모드 및 포인트 컬러 커스텀, 식단 복사, 메뉴 클릭 시 구글 검색 기능이 추가되었습니다.",
+  "latest_version": "0.4.2",
+  "update_message": "일간(전날/다음날) 및 주간(지난주/다음주) 식단 이동 기능과 원하는 날짜 조회 기능이 추가되었습니다.",
   "download_url": "https://github.com/Mirae204/kopo-diet-notice/releases/latest",
   "notice": {
     "active": false,
-    "id": "20261208_v041",
+    "id": "20261211_v042",
     "title": "새 소식",
     "content": ""
   }
